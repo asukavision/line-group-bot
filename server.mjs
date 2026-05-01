@@ -12,7 +12,7 @@ import { generateReply } from "./lib/ai.mjs";
 import { fetchSystemPrompt, fetchKnowledge, fetchHistory, appendHistory } from "./lib/sheets.mjs";
 
 const PROJECT_ROOT = dirname(import.meta.url.replace("file://", ""));
-dotenv.config({ path: join(PROJECT_ROOT, ".env") });
+dotenv.config({ path: join(PROJECT_ROOT, ".env"), override: true });
 
 const config = {
   channelAccessToken: process.env.LINE_CHANNEL_ACCESS_TOKEN,
